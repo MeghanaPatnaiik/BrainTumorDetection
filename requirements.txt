@@ -1,0 +1,8 @@
+numpy
+autoray
+matplotlib
+scikit-learn
+tensorflow
+pennylane
+cirq
+sympy
